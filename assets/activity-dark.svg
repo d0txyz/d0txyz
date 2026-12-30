@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 220" width="1280" height="220" role="img" aria-labelledby="title desc">
   <title id="title">Recent activity</title>
-  <desc id="desc">1013 contributions on 28 active days in the last 30 days. Bars show contributions per week for the last 12 weeks.</desc>
+  <desc id="desc">982 contributions on 28 active days in the last 30 days. Bars show contributions per week for the last 12 weeks.</desc>
   <path d="M0 2H1280" stroke="#F0F3F6" stroke-width="3"/><path d="M0 219H1280" stroke="#30363D" stroke-width="2"/>
   <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
-    <text x="4" y="118" fill="#F0F3F6" font-size="68" font-weight="700">1013</text>
+    <text x="4" y="118" fill="#F0F3F6" font-size="68" font-weight="700">982</text>
     <text x="4" y="160" fill="#8D96A0" font-size="22">contributions, last 30 days</text>
     <text x="388" y="118" fill="#F0F3F6" font-size="68" font-weight="700">28</text>
     <text x="388" y="160" fill="#8D96A0" font-size="22">active days</text>
     <text x="788" y="50" fill="#8D96A0" font-size="21">per week, last 12 weeks</text>
     <path d="M788 161H1276" stroke="#30363D" stroke-width="2"/>
-    <path d="M788 160V158Q788 154 792 154H810Q814 154 814 158V160Z" fill="#8D96A0"/><path d="M830 160V152Q830 148 834 148H852Q856 148 856 152V160Z" fill="#8D96A0"/><rect x="872" y="157" width="26" height="3" rx="1.5" fill="#30363D"/><path d="M914 160V153Q914 149 918 149H936Q940 149 940 153V160Z" fill="#8D96A0"/><path d="M956 160V139Q956 135 960 135H978Q982 135 982 139V160Z" fill="#8D96A0"/><path d="M998 160V145Q998 141 1002 141H1020Q1024 141 1024 145V160Z" fill="#8D96A0"/><path d="M1040 160V118Q1040 114 1044 114H1062Q1066 114 1066 118V160Z" fill="#8D96A0"/><path d="M1082 160V109Q1082 105 1086 105H1104Q1108 105 1108 109V160Z" fill="#8D96A0"/><path d="M1124 160V97Q1124 93 1128 93H1146Q1150 93 1150 97V160Z" fill="#8D96A0"/><path d="M1166 160V121Q1166 117 1170 117H1188Q1192 117 1192 121V160Z" fill="#8D96A0"/><path d="M1208 160V123Q1208 119 1212 119H1230Q1234 119 1234 123V160Z" fill="#8D96A0"/><path d="M1250 160V80Q1250 76 1254 76H1272Q1276 76 1276 80V160Z" fill="#6E8BFF"/>
-    <g font-size="21"><text x="788" y="192" text-anchor="start" fill="#8D96A0">Oct</text><text x="914" y="192" text-anchor="start" fill="#8D96A0">Nov</text><text x="1124" y="192" text-anchor="start" fill="#8D96A0">Dec</text><text x="1263.0" y="66" text-anchor="middle" fill="#F0F3F6">297</text></g>
+    <path d="M788 160V158Q788 154 792 154H810Q814 154 814 158V160Z" fill="#8D96A0"/><path d="M830 160V154Q830 150 834 150H852Q856 150 856 154V160Z" fill="#8D96A0"/><rect x="872" y="157" width="26" height="3" rx="1.5" fill="#30363D"/><path d="M914 160V154Q914 150 918 150H936Q940 150 940 154V160Z" fill="#8D96A0"/><path d="M956 160V142Q956 138 960 138H978Q982 138 982 142V160Z" fill="#8D96A0"/><path d="M998 160V147Q998 143 1002 143H1020Q1024 143 1024 147V160Z" fill="#8D96A0"/><path d="M1040 160V123Q1040 119 1044 119H1062Q1066 119 1066 123V160Z" fill="#8D96A0"/><path d="M1082 160V114Q1082 110 1086 110H1104Q1108 110 1108 114V160Z" fill="#8D96A0"/><path d="M1124 160V103Q1124 99 1128 99H1146Q1150 99 1150 103V160Z" fill="#8D96A0"/><path d="M1166 160V125Q1166 121 1170 121H1188Q1192 121 1192 125V160Z" fill="#8D96A0"/><path d="M1208 160V127Q1208 123 1212 123H1230Q1234 123 1234 127V160Z" fill="#8D96A0"/><path d="M1250 160V80Q1250 76 1254 76H1272Q1276 76 1276 80V160Z" fill="#6E8BFF"/>
+    <g font-size="21"><text x="788" y="192" text-anchor="start" fill="#8D96A0">Oct</text><text x="914" y="192" text-anchor="start" fill="#8D96A0">Nov</text><text x="1124" y="192" text-anchor="start" fill="#8D96A0">Dec</text><text x="1263.0" y="66" text-anchor="middle" fill="#F0F3F6">328</text></g>
   </g>
 </svg>
